@@ -12,10 +12,13 @@ his help with this project and the use of his CNC router. :)
 
 ## Materials
 
-- TAP Plastics [Acrylic](https://www.tapplastics.com/product/plastics/cut_to_size_plastic/acrylic_sheets_color/341)
-  - 12x 16"x12" Opaque Black, 3mm
-  - 4x 16"x12" Opaque Black, 6mm
-  - 4x 16"x12" Lighting White - 45% Light Transmission, 6mm
+- TAP Plastics
+  - [Acrylic](https://www.tapplastics.com/product/plastics/cut_to_size_plastic/acrylic_sheets_color/341) panels
+    - 12x 16"x12" Opaque Black, 3mm
+    - 4x 16"x12" Opaque Black, 6mm
+    - 4x 16"x12" Lighting White - 45% Light Transmission, 6mm
+  - 1x [Small BD-25/2 Hypo Applicator](https://www.tapplastics.com/product/supplies_tools/plastic_tools_supplies/hypo_type_solvent_cement_applicator/409)
+  - 1x [Weld-On 3 Cement 4oz](https://www.tapplastics.com/product/repair_products/plastic_adhesives/weld_on_3_cement/131)
 - 226x WS2812B LED strip
   - cut to 28x 8-LED long segments + 2 individual LEDs for colon
 - McMaster hardware
@@ -41,18 +44,23 @@ his help with this project and the use of his CNC router. :)
 
 ## Milling and Stacking Order
 
-- Top layer, segments fit through these
-  - 1x cutF-top-dot-3mm.nc
-  - 1x cutF-bottom-dot-3mm.nc
-  - 2x cutF-none-3mm.nc
-- 4x cutD-inset-6mm.nc
+- Bolt
+- Small washer
+- Top layer, segments fit through these, glue to inset ledge below
+  - 1x [cutF-top-dot-3mm.nc](cutF-top-dot-3mm.nc)
+  - 1x [cutF-bottom-dot-3mm.nc](cutF-bottom-dot-3mm.nc)
+  - 2x [cutF-none-3mm.nc](cutF-none-3mm.nc)
+- 4x [cutD-inset-6mm.nc](cutD-inset-6mm.nc)
 - Spacer
-- 4x cutE-inset-3mm.nc
-- 4x cutC-jig-3mm.nc
-  - LEDs go into this
+- 4x [cutE-inset-3mm.nc](cutE-inset-3mm.nc)
+- 4x [cutC-jig-3mm.nc](cutC-jig-3mm.nc)
+  - LEDs go behind this
 - Spacer
-- 4x cutB-spacer-6mm-white.nc
-  - I ended up using 4x cutB-segments-6mm.nc to get smaller segments
+- 4x [cutB-spacer-6mm-white.nc](cutB-spacer-6mm-white.nc)
+  - I ended up using 4x [cutB-segments-6mm.nc](cutB-segments-6mm.nc) to get smaller segments
+- Plywood
+- Large washer
+- Nut
 
 ## Tinkey setup
 
