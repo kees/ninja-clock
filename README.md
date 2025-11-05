@@ -12,10 +12,10 @@ his help with this project and the use of his CNC router. :)
 
 ## Materials
 
-- TAP Plastics
-  - 12x 16"x12" black acrylic 3mm
-  - 4x 16"x12" black acrylic 6mm
-  - 4x 16"x12" 6mm 45% opacity white acrylic
+- TAP Plastics [Acrylic](https://www.tapplastics.com/product/plastics/cut_to_size_plastic/acrylic_sheets_color/341)
+  - 12x 16"x12" Opaque Black, 3mm
+  - 4x 16"x12" Opaque Black, 6mm
+  - 4x 16"x12" Lighting White - 45% Light Transmission, 6mm
 - 226x WS2812B LED strip
   - cut to 28x 8-LED long segments + 2 individual LEDs for colon
 - McMaster hardware
