@@ -19,18 +19,25 @@ his help with this project and the use of his CNC router. :)
 - 226x WS2812B LED strip
   - cut to 28x 8-LED long segments + 2 individual LEDs for colon
 - McMaster hardware
+  - 24x #6-32 2" bolts
+    - 1x [91251A159](https://www.mcmaster.com/nav/enter.asp?partnum=91251A159) Black-Oxide Alloy Steel Socket Head Screw, 6-32 Thread Size, 2" Long, Packs of 50
+  - 24x #6-32 1/4" nuts
+    - 1x [90760A170](https://www.mcmaster.com/nav/enter.asp?partnum=90760A170) Steel Narrow-Profile Hex Nuts, Black-Oxide, 6-32 Thread Size, 1/4" Wide, Packs of 10
+  - 48x #6-32 1/4" spacers
+    - 2x [90176A133](https://www.mcmaster.com/nav/enter.asp?partnum=90176A133) Nylon Unthreaded Spacers, 1/4" OD, 1/4" Long, Black, Packs of 25
   - 24x #6-32 small washers (top)
+    - 2x [98029A025](https://www.mcmaster.com/nav/enter.asp?partnum=98029A025) Black-Oxide Steel Washer for Number 6 Screw Size, General Purpose, 0.156" ID, Packs of 25
   - 24x #6-32 large washers (back)
-  - 48x #6-32 spacers
-  - 24x #6-32 nuts
-  - 24x #6-32 bolts
+    - 1x [91090A100](https://www.mcmaster.com/nav/enter.asp?partnum=91090A100) Zinc-Plated Steel Washers, Oversized, for Number 6 Screw Size, 0.141" ID, 0.625" OD, Packs of 50
+- Adafruit electrical stuff
+  - 1x [Pixel Trinkey](https://www.adafruit.com/product/5953) - USB Key for NeoPixel
+  - 4x [3-pin JST SM Plug + Receptacle Cable Set](https://www.adafruit.com/product/1663)
+    - for connecting between digits
+  - 1x [5V 10A switching power supply](https://www.adafruit.com/product/658)
+    - for driving the LEDs
+  - 1x [Female DC Power adapter](https://www.adafruit.com/product/368) - 2.1mm jack to screw terminal block
+- lots of [22awg stranded-core wire](https://www.adafruit.com/product/3111), black, red, white
 - 48"x24" 1/2" plywood (backing)
-- lots of 22awg stranded-core wire, black, red, white
-- Adafruit electricals
-  - 1x Adafruit Pixel Trinkey - USB Key for NeoPixel
-  - 4x 3-pin JST SM Plug + Receptacle Cable Set
-  - 1x 5V 10A switching power supply
-  - 1x Female DC Power adapter - 2.1mm jack to screw terminal block
 
 ## Milling and Stacking Order
 
