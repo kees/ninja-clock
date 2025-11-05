@@ -19,9 +19,9 @@ his help with this project and the use of his CNC router. :)
     - 4x 16"x12" Lighting White - 45% Light Transmission, 6mm
   - 1x [Small BD-25/2 Hypo Applicator](https://www.tapplastics.com/product/supplies_tools/plastic_tools_supplies/hypo_type_solvent_cement_applicator/409)
   - 1x [Weld-On 3 Cement 4oz](https://www.tapplastics.com/product/repair_products/plastic_adhesives/weld_on_3_cement/131)
-- 226x WS2812B LED strip
+- 226x [WS2812B LED strip](https://www.amazon.com/s?k=WS2812B)
   - cut to 28x 8-LED long segments + 2 individual LEDs for colon
-- McMaster hardware
+- Fastener Hardware
   - 24x #6-32 2" bolts
     - 1x [91251A159](https://www.mcmaster.com/nav/enter.asp?partnum=91251A159) Black-Oxide Alloy Steel Socket Head Screw, 6-32 Thread Size, 2" Long, Packs of 50
   - 24x #6-32 1/4" nuts
