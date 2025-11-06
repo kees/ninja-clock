@@ -62,7 +62,7 @@ his help with this project and the use of his CNC router. :)
 - Large washer
 - Nut
 
-## Tinkey setup
+## Trinkey setup
 
 - Copy [code-over-usb.py](code-over-usb.py) to Trinkey USB CircuitPython drive
 - Run [clock-over-usb.py](clock-over-usb.py) to drive Trinkey with current time
